@@ -25,8 +25,8 @@ Welcome to my GitHub profile! I am a Finance & Accounting student and aspiring A
 
 I'm always open to collaborating on interesting Finance & AI/ML projects or discussing new ideas. Feel free to reach out to me!
 
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/@noble_mind_08)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abiyirqulovjavlonbek@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/noble_mind_08)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=abiyirqulovjav@gmail.com)
 
 ---
 
